@@ -23,8 +23,9 @@ We are actively shipping work in the following areas:
 Presentations are a current focus: we build them as standalone
 HTML files (works offline, no PowerPoint required) and as clean
 PDF exports for printing and sharing. Pricing starts from 100 ₽.
-Live example: open Progects/Site.html and Progects/exe.py to see
-the single-file style we ship — presentations follow the same
+Live examples: open Progects/Site.html, Progects/presentation.html,
+Progects/exe.py and Progects/Windows.py to see the single-file style
+we ship — presentations and desktop examples follow the same
 "one file, works anywhere" approach.
 
 
@@ -52,10 +53,22 @@ AutonomIT-main/
     |                         Contains links to live sites hosted
     |                         on free Netlify domains.
     |
+    |-- presentation.html     Example of a single-file HTML presentation.
+    |                         Opens in any browser, works offline,
+    |                         adaptive for phone, tablet and projector.
+    |                         Demonstrates the same "one file, works
+    |                         anywhere" delivery style used for client
+    |                         presentations (PDF/HTML).
+    |
     |-- exe.py                Windows program example (Python, tkinter).
-                              Opens a window that shows the portfolio
-                              text with styled headings and separators,
-                              scrolling and select-all.
+    |                         Opens a window that shows the portfolio
+    |                         text with styled headings and separators,
+    |                         scrolling and select-all.
+    |
+    |-- Windows.py            Windows desktop program example (Python).
+                              A companion example to exe.py: demonstrates
+                              the team's approach to standalone Windows
+                              utilities and desktop UI scripts.
 
 
 WHAT IS INSIDE
@@ -76,9 +89,21 @@ Progects/Site.html
 Open it in any browser to see an example of a website made as one
 HTML file (HTML + CSS + JavaScript together).
 
+Progects/presentation.html
+Open it in any browser to see an example of a presentation made as
+one HTML file. No installation, no PowerPoint, no external assets —
+a practical demonstration of the offline-ready HTML presentation
+format we deliver.
+
 Progects/exe.py
 Example of a Windows desktop program. The portfolio text is stored
 inside the script and shown in a scrollable window.
+
+Progects/Windows.py
+Another Windows desktop program example in Python. It shows the
+same self-contained script style: the file can be run directly,
+adapted for a specific task, and packaged into a Windows executable
+when needed.
 
 
 HOW TO USE
@@ -89,22 +114,29 @@ Open any file from Autonom_Portfolio/ in a text editor.
 Open the website example:
 Double-click Progects/Site.html.
 
-Run the Windows program example:
+Open the presentation example:
+Double-click Progects/presentation.html.
+It opens in a browser and works offline.
+
+Run the Windows program examples:
 
   Install Python 3 (tkinter is included on Windows).
   Run: py Progects/exe.py
+  Run: py Progects/Windows.py
 
 Build a .exe file:
 
   Install auto-py-to-exe: pip install auto-py-to-exe
   Run: py -m auto_py_to_exe
-  Select Progects/exe.py, choose "One File" and "Window Based",
+  Select Progects/exe.py or Progects/Windows.py,
+  choose "One File" and "Window Based",
   then convert.
 
 View a presentation example:
 Any HTML presentation we deliver is a single .html file —
 double-click to open in a browser, works offline, adaptive
-for phone, tablet and projector.
+for phone, tablet and projector. See Progects/presentation.html
+for the repository example.
 
 
 CONTACTS
