@@ -295,8 +295,8 @@ Conditions:
 ==================================================
 CONTACTS
 ==================================================
-
-Telegram contact: @elliotandersonela
+The Creator : @SaA1DeN
+Telegram Manager: @elliotandersonela
 Telegram channel: https://t.me/AutonombySa1DeN
 Website: https://itautonom.netlify.app/
 GitHub: https://github.com/itautonom/AutonomIT
