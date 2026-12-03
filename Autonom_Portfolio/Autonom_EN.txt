@@ -1,5 +1,3 @@
-English translation:
-
 PORTFOLIO
 ==================================================
 TEAM SERVICES
@@ -18,7 +16,7 @@ Development:
 - Automation of tasks and business processes
 - Bots and parsers
 - APIs and integrations
-- Improvement and optimization of existing projects
+- Refinement and optimization of existing projects
 - Bug fixing and technical support
 - Presentations for educational purposes
 
@@ -28,7 +26,7 @@ Project development from scratch:
 - Design and layout
 - Development
 - Testing
-- Publication and configuration
+- Publication and setup
 - Support and development
 
 AI solutions:
@@ -69,6 +67,9 @@ Additionally:
 - Regular updates
 - Further project development
 - Outsourcing / outstaffing — dedicated developers and teams
+
+Windows activation:
+- Windows activation — from 400 ₽
 
 ==================================================
 TEAM TECHNOLOGIES
@@ -147,14 +148,14 @@ FIRMWARE AND MICROCONTROLLERS
 
 Services:
 
-- Development of firmware for microcontrollers
+- Firmware development for microcontrollers
   (Arduino, ESP32, STM32, AVR, PIC, RP2040)
 - Firmware for Raspberry Pi and single-board computers
 - Work with peripherals: sensors, motors, servos,
   relays, displays, buttons, encoders
 - Communication protocols: UART, I2C, SPI, CAN, Modbus, 1-Wire
 - Wireless communication: Wi-Fi, Bluetooth / BLE, LoRa, RF
-- Flashing of ready-made devices (routers, cameras, printers)
+- Firmware for ready-made devices (routers, cameras, printers)
 - Recovery of devices after failed flashing
 - Optimization for low memory and low power consumption
 - Bootloader and offline updates (SD, USB, local server)
@@ -162,8 +163,8 @@ Services:
 
 Technologies:
 
-- Languages: C, C++, MicroPython, CircuitPython, assembler
-- Environments: Arduino IDE, PlatformIO, STM32CubeIDE, MPLAB, VS Code
+- Languages: C, C++, MicroPython, CircuitPython, assembly
+- IDEs: Arduino IDE, PlatformIO, STM32CubeIDE, MPLAB, VS Code
 - OS: FreeRTOS, Zephyr, bare-metal
 - Platforms: Arduino, ESP32 / ESP8266, STM32, RP2040, ATmega, PIC
 - Board design: KiCad, EasyEDA
@@ -175,7 +176,7 @@ Offline direction:
 - Updates without internet
 - Operation in isolated and industrial systems
 
-Work with office files
+ Work with office files
 - .docx, .docm, .dotx, .dotm, .xlsx, .xlsm, .xltx, .xltm, .xlsb, .xlam, .pptx, .pptm,
 .potx, .potm, .ppam, .ppsx, .ppsm, .sldx, .sldm, .thmx, Normal.dotm, Book.xltx, Blank.potx
 
@@ -191,18 +192,18 @@ What we do:
 - Structure, script and slide text
 - Design, infographics, schemes, diagrams
 - Selection and processing of images, icons, illustrations
-- Adaptation to corporate identity and brand book
+- Adaptation to corporate style and brand book
 - Pitch decks for investors and project defenses
 - Commercial proposals, catalogs, reports
-- Educational presentations and presentations for conferences
+- Educational and conference presentations
 
 Delivery formats:
-- PDF — for showing, printing and sending
+- PDF — for display, printing and sending
 - HTML — interactive presentation in the browser
 - HTML version works offline, without installing software
 - Responsive for phone, tablet and projector
-- Animations and transitions in the HTML version
-- Source files on request (Figma, PPTX)
+- Animations and transitions in HTML version
+- On request — source files (Figma, PPTX)
 
 Technologies:
 - HTML5, CSS3, JavaScript
@@ -220,12 +221,12 @@ HOW WE WORK
 3. Prototype and design
 4. Development
 5. Testing
-6. Launch and configuration
+6. Launch and setup
 7. Support and development
 
 Work formats:
 - Fixed price
-- Hourly rate
+- Hourly payment
 - Subscription / long-term contract
 
 Guarantees:
@@ -238,14 +239,14 @@ Guarantees:
 TEAM WORKING CONDITIONS
 ==================================================
 
-1. We receive the request
-2. We agree on price and deadlines
+1. We receive a request
+2. We discuss price and deadlines
 3. We perform the work according to the technical specification
 4. We show the result
 5. We receive payment
 6. The project transfers to you
 7. For continuation — updates, support,
-   development — we agree on a contract
+   development — we discuss a contract
 
 --------------------------------------------------
 
@@ -259,8 +260,8 @@ REVISIONS AND DEADLINES
 REVISIONS
 
 - 2 free rounds of revisions within the technical specification
-- Revisions beyond the technical specification are paid separately
-- Changes to the technical specification during the process = revision of price and deadlines
+- Revisions beyond the technical specification — paid separately
+- Changing the technical specification during work = revision of price and deadlines
 - Minor revisions during work — free
 
 --------------------------------------------------
@@ -268,11 +269,11 @@ DEADLINES
 --------------------------------------------------
 
 - Deadlines are fixed after approval of the technical specification
-- Delays due to the customer (no response, no
+- Delays due to the client (no response, no
   materials) shift the deadline
-- Urgency ("needed yesterday") — surcharge +30–100%
+- Urgency (“needed yesterday”) — surcharge +30–100%
 - We warn about delays in advance
-- If we are late due to our fault — 30% discount
+- If we are late due to our own fault — 30% discount
 
 ==================================================
 CURRENT SERVICES
@@ -280,24 +281,26 @@ CURRENT SERVICES
 - One-page website — from 1,000 ₽ (5/5)
 - Multi-page website — from 2,000 ₽ (5/5)
 - Windows program (.exe) — from 3,000 ₽ (4/5)
-- Special tasks / with AI — from 1,500 ₽ or personally (3/5)
+- Special tasks / with AI — from 1,500 ₽ or individually (3/5)
 - Presentations on any topic (PDF and HTML) — from 100 ₽ (5/5)
+- Windows activation — from 400 ₽
 
 Conditions:
 
 - Websites — on a free domain. Paid domain — by agreement.
 - Deadlines — by agreement.
-- First test, after payment — source code.
+- First a test, after payment — the source code.
 - Presentations — on any topics in PDF and HTML formats;
-  cost depends on the number of slides, amount of text
+  the cost depends on the number of slides, amount of text
   and design complexity.
 
 ==================================================
 CONTACTS
 ==================================================
+
 The Creator : @SaA1DeN
 Telegram Manager: @elliotandersonela
-Telegram channel: https://t.me/AutonombySa1DeN
+Telegram channel : https://t.me/AutonombySa1DeN
 Website: https://itautonom.netlify.app/
 GitHub: https://github.com/itautonom/AutonomIT
 Email: itautonom@gmail.com
